@@ -1,0 +1,95 @@
+[1mdiff --cc README.md[m
+[1mindex 850a134,79e6790..0000000[m
+[1m--- a/README.md[m
+[1m+++ b/README.md[m
+[36m@@@ -1,85 -1,1 +1,89 @@@[m
+[31m -# Ganesh_Portfolio[m
+[32m++<<<<<<< HEAD[m
+[32m +# Modern DevOps Portfolio[m
+[32m +[m
+[32m +A professional, high-performance portfolio website built with React and Vite, specifically designed for DevOps Engineers and Cloud Professionals.[m
+[32m +[m
+[32m +## 🚀 Features[m
+[32m +[m
+[32m +- **Dynamic Theming**: Three distinct professional themes (Midnight Slate, Cyber Dusk, and Arctic Snow) with persistent storage.[m
+[32m +- **Advanced Animations**: Smooth scroll reveals, staggered grid entrances, 3D hover effects, and a custom scroll progress bar.[m
+[32m +- **Responsive Design**: Fully optimized for all devices, from large desktop monitors to mobile phones.[m
+[32m +- **Glassmorphism UI**: Modern aesthetic using backdrop blurs and subtle gradients.[m
+[32m +- **Interactive Components**: Scroll-spy navigation, back-to-top functionality, and a technical terminal visualizer.[m
+[32m +[m
+[32m +## 🛠️ Tech Stack[m
+[32m +[m
+[32m +- **Framework**: [React.js](https://reactjs.org/) (v18+)[m
+[32m +- **Build Tool**: [Vite](https://vitejs.dev/)[m
+[32m +- **Styling**: Modern CSS3 with Variables & Keyframes[m
+[32m +- **Icons**: [FontAwesome](https://fontawesome.com/)[m
+[32m +- **Fonts**: Space Grotesk & Inter[m
+[32m +[m
+[32m +## 📦 Project Structure[m
+[32m +[m
+[32m +```text[m
+[32m +portfolio-react/[m
+[32m +├── src/[m
+[32m +│   ├── assets/       # Images and static assets[m
+[32m +│   ├── App.jsx       # Main application logic and state[m
+[32m +│   ├── index.css     # Comprehensive global styling and themes[m
+[32m +│   └── main.jsx      # Entry point[m
+[32m +├── index.html        # Main HTML template[m
+[32m +├── vite.config.js    # Vite configuration[m
+[32m +└── package.json      # Dependencies and scripts[m
+[32m +```[m
+[32m +[m
+[32m +## 🚀 Getting Started[m
+[32m +[m
+[32m +### Prerequisites[m
+[32m +[m
+[32m +- [Node.js](https://nodejs.org/) (Latest LTS recommended)[m
+[32m +- npm (comes with Node.js)[m
+[32m +[m
+[32m +### Installation[m
+[32m +[m
+[32m +1. Clone the repository:[m
+[32m +   ```bash[m
+[32m +   git clone <your-repo-url>[m
+[32m +   ```[m
+[32m +[m
+[32m +2. Navigate to the project folder:[m
+[32m +   ```bash[m
+[32m +   cd portfolio-react[m
+[32m +   ```[m
+[32m +[m
+[32m +3. Install dependencies:[m
+[32m +   ```bash[m
+[32m +   npm install[m
+[32m +   ```[m
+[32m +[m
+[32m +### Development[m
+[32m +[m
+[32m +Start the local development server:[m
+[32m +```bash[m
+[32m +npm run dev[m
+[32m +```[m
+[32m +The application will be available at `http://localhost:5173`.[m
+[32m +[m
+[32m +### Production Build[m
+[32m +[m
+[32m +Create an optimized production build:[m
+[32m +```bash[m
+[32m +npm run build[m
+[32m +```[m
+[32m +The output will be generated in the `dist/` folder.[m
+[32m +[m
+[32m +## 🎨 Customization[m
+[32m +[m
+[32m +### Changing Themes[m
+[32m +Themes are managed via CSS variables in `src/index.css`. You can modify colors for `midnight`, `cyber`, and `arctic` themes under the `:root` and `[data-theme]` selectors.[m
+[32m +[m
+[32m +### Updating Projects & Skills[m
+[32m +Edit the content arrays within `src/App.jsx` to update your personal information, technical skills, projects, and certifications.[m
+[32m +[m
+[32m +## 📄 License[m
+[32m +[m
+[32m +This project is open-source and available under the ISC License.[m
+[32m++=======[m
+[32m++# Ganesh_Portfolio[m
+[32m++>>>>>>> 7b81c1aa20e15fdc105824a19264930fc030a665[m

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Modern DevOps Portfolio
 
 A professional, high-performance portfolio website built with React and Vite, specifically designed for DevOps Engineers and Cloud Professionals.
@@ -83,3 +84,6 @@ Edit the content arrays within `src/App.jsx` to update your personal information
 ## 📄 License
 
 This project is open-source and available under the ISC License.
+=======
+# Ganesh_Portfolio
+>>>>>>> 7b81c1aa20e15fdc105824a19264930fc030a665
