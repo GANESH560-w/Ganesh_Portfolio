@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
+import emailjs from '@emailjs/browser';
 import './App.css';
 
 // Import images
@@ -18,6 +19,28 @@ function App() {
   
   const revealRefs = useRef([]);
   revealRefs.current = [];
+
+  const form = useRef();
+  const [emailStatus, setEmailStatus] = useState('');
+
+  const sendEmail = (e) => {
+    e.preventDefault();
+    setEmailStatus('sending');
+
+    // TODO: Replace 'YOUR_PUBLIC_KEY' with your actual EmailJS Public Key
+    // You can find it in your EmailJS dashboard: Account > API Keys > Public Key
+    emailjs.sendForm('service_i4a0crd', 'template_znkzbw3', form.current, '1FZsHBkDovtiihoQg')
+      .then((result) => {
+          console.log(result.text);
+          setEmailStatus('success');
+          e.target.reset();
+          setTimeout(() => setEmailStatus(''), 5000);
+      }, (error) => {
+          console.log(error.text);
+          setEmailStatus('error');
+          setTimeout(() => setEmailStatus(''), 5000);
+      });
+  };
 
   const addToRefs = (el) => {
     if (el && !revealRefs.current.includes(el)) {
@@ -488,7 +511,7 @@ function App() {
               </div>
             </div>
             <div className="contact-form-container fade-in" ref={addToRefs}>
-              <form action="https://formspree.io/f/jadhavganesh35768@gmail.com" method="POST" className="contact-form">
+              <form ref={form} onSubmit={sendEmail} className="contact-form">
                 <div className="form-group">
                   <label>Full Name</label>
                   <input type="text" name="name" placeholder="John Doe" required />
@@ -505,10 +528,12 @@ function App() {
                   <label>Message</label>
                   <textarea name="message" rows="5" placeholder="How can I help you?" required></textarea>
                 </div>
-                <button type="submit" className="btn-submit">
-                  <span>Send Message</span>
-                  <i className="fas fa-paper-plane"></i>
+                <button type="submit" className="btn-submit" disabled={emailStatus === 'sending'}>
+                  <span>{emailStatus === 'sending' ? 'Sending...' : 'Send Message'}</span>
+                  <i className={`fas ${emailStatus === 'sending' ? 'fa-spinner fa-spin' : 'fa-paper-plane'}`}></i>
                 </button>
+                {emailStatus === 'success' && <p className="status-msg success"><i className="fas fa-check-circle"></i> Message sent successfully!</p>}
+                {emailStatus === 'error' && <p className="status-msg error"><i className="fas fa-exclamation-circle"></i> Failed to send message. Please try again.</p>}
               </form>
             </div>
           </div>
