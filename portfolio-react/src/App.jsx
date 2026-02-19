@@ -303,8 +303,8 @@ function App() {
               <p>I thrive on solving complex infrastructure challenges and implementing automation that improves development efficiency and system reliability. Currently, I'm working as a DevOps Intern, further refining my skills in real-world production environments.</p>
               <div className="about-stats">
                 <div className="stat-item">
-                  <span className="stat-num">2+</span>
-                  <span className="stat-label">Years Learning</span>
+                  <span className="stat-num">1+</span>
+                  <span className="stat-label">Year Learning</span>
                 </div>
                 <div className="stat-item">
                   <span className="stat-num">10+</span>
@@ -381,6 +381,33 @@ function App() {
         </div>
       </section>
 
+      {/* Professional Course Section */}
+      <section id="professional-course" className="section">
+        <div className="container">
+          <div className="section-title fade-in" ref={addToRefs}>
+            <h2>Professional <span className="text-gradient">Course</span></h2>
+            <div className="underline"></div>
+          </div>
+          <div className="course-card fade-in" ref={addToRefs}>
+            <div className="course-card-inner glass-effect">
+              <div className="course-icon">
+                <i className="fas fa-graduation-cap"></i>
+              </div>
+              <div className="course-content">
+                <h3>DevOps and Cloud Using AI</h3>
+                <span className="institute">CloudBlitz Institute, Pune</span>
+                <p>Comprehensive training in modern DevOps practices, cloud infrastructure management, and AI integration for automated operations.</p>
+                <div className="course-tags">
+                  <span className="tag">DevOps</span>
+                  <span className="tag">Cloud Computing</span>
+                  <span className="tag">AI Integration</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Experience Section */}
       <section id="experience" className="section bg-alt">
         <div className="container">
@@ -389,7 +416,7 @@ function App() {
             <div className="underline"></div>
           </div>
           <div className="timeline">
-            <TimelineItem date="2026 - Present" title="DevOps & Cloud Engineer Intern" company="Hishan Lab Pvt. Ltd." desc="Managing AWS cloud infrastructure and implementing automated CI/CD pipelines using Jenkins and GitHub Actions. Responsible for containerizing applications with Docker and orchestration with Kubernetes." refCallback={addToRefs} />
+            <TimelineItem date="2025 - Present" title="DevOps & Cloud Engineer Intern" company="Hishan Lab Pvt. Ltd." desc="Managing AWS cloud infrastructure and implementing automated CI/CD pipelines using Jenkins and GitHub Actions. Responsible for containerizing applications with Docker and orchestration with Kubernetes." refCallback={addToRefs} />
           </div>
         </div>
       </section>
@@ -472,70 +499,118 @@ function App() {
             <div className="underline"></div>
           </div>
           <div className="cert-grid">
-            <div className="cert-item fade-in" ref={addToRefs}>
-              <i className="fab fa-aws"></i>
-              <span>AWS Certified Solutions Architect</span>
-            </div>
-            <div className="cert-item fade-in" ref={addToRefs}>
-              <i className="fab fa-docker"></i>
-              <span>Docker Certified Associate</span>
-            </div>
+            <CertCard 
+              title="Introduction to Cloud Security"
+              company="Coursera"
+              year="2024"
+              icon="fas fa-shield-alt"
+              refCallback={addToRefs}
+            />
+            <CertCard 
+              title="Introduction to Cloud Computing"
+              company="Coursera"
+              year="2024"
+              icon="fas fa-cloud"
+              refCallback={addToRefs}
+            />
+            <CertCard 
+              title="Job Simulation Solution Architecture"
+              company="The Forage"
+              year="2024"
+              icon="fas fa-project-diagram"
+              refCallback={addToRefs}
+            />
+            <CertCard 
+              title="Introduction to Docker & Microservices"
+              company="Udemy"
+              year="2024"
+              icon="fab fa-docker"
+              refCallback={addToRefs}
+            />
+            <CertCard 
+              title="Linux Bash Shell Scripting"
+              company="Udemy"
+              year="2024"
+              icon="fab fa-linux"
+              refCallback={addToRefs}
+            />
+            <CertCard 
+              title="Python Certification"
+              company="HackerRank"
+              year="2024"
+              icon="fab fa-python"
+              refCallback={addToRefs}
+            />
           </div>
         </div>
       </section>
 
       {/* Contact Section */}
-      <section id="contact" className="section">
+      <section id="contact" className="section contact-section">
         <div className="container">
           <div className="section-title fade-in" ref={addToRefs}>
-            <h2>Get In Touch</h2>
+            <h2>Get In <span className="text-gradient">Touch</span></h2>
             <div className="underline"></div>
           </div>
-          <div className="contact-wrapper">
-            <div className="contact-info-card fade-in" ref={addToRefs}>
-              <h3>Let's Connect</h3>
-              <p>HRs and recruiters can contact me directly through this form. I'm always open to discussing new opportunities, cloud architecture challenges, or DevOps best practices.</p>
-              <div className="contact-methods">
-                <a href="mailto:jadhavganesh35768@gmail.com" className="contact-item">
-                  <i className="fas fa-envelope"></i>
-                  <span>jadhavganesh35768@gmail.com</span>
-                </a>
-                <a href="https://www.linkedin.com/in/ganesh-jadhav-887063256" target="_blank" rel="noopener noreferrer" className="contact-item">
-                  <i className="fab fa-linkedin"></i>
-                  <span>LinkedIn</span>
-                </a>
-                <a href="https://github.com/GANESH560-w" target="_blank" rel="noopener noreferrer" className="contact-item">
-                  <i className="fab fa-github"></i>
-                  <span>GitHub</span>
-                </a>
-              </div>
-            </div>
-            <div className="contact-form-container fade-in" ref={addToRefs}>
-              <form ref={form} onSubmit={sendEmail} className="contact-form">
-                <div className="form-group">
-                  <label>Full Name</label>
-                  <input type="text" name="name" placeholder="John Doe" required />
+          <div className="contact-container">
+             <div className="contact-card glass-effect fade-in" ref={addToRefs}>
+                <div className="contact-header">
+                    <h3>Let's Collaborate</h3>
+                    <p>Ready to automate your infrastructure? Drop me a message.</p>
                 </div>
-                <div className="form-group">
-                  <label>Email Address</label>
-                  <input type="email" name="email" placeholder="john@example.com" required />
+                <form ref={form} onSubmit={sendEmail} className="modern-form">
+                    <div className="input-group">
+                        <input type="text" name="name" required placeholder=" " />
+                        <label>Your Name</label>
+                        <i className="fas fa-user"></i>
+                    </div>
+                    <div className="input-group">
+                        <input type="email" name="email" required placeholder=" " />
+                        <label>Your Email</label>
+                        <i className="fas fa-envelope"></i>
+                    </div>
+                    <div className="input-group">
+                        <input type="text" name="subject" required placeholder=" " />
+                        <label>Subject</label>
+                        <i className="fas fa-tag"></i>
+                    </div>
+                    <div className="input-group textarea-group">
+                        <textarea name="message" rows="5" required placeholder=" "></textarea>
+                        <label>Message</label>
+                        <i className="fas fa-comment-alt"></i>
+                    </div>
+                    <button type="submit" className="submit-btn" disabled={emailStatus === 'sending'}>
+                        {emailStatus === 'sending' ? 'Sending...' : 'Send Message'}
+                        <i className="fas fa-paper-plane"></i>
+                    </button>
+                    {emailStatus === 'success' && <p className="status-msg success">Message sent successfully!</p>}
+                    {emailStatus === 'error' && <p className="status-msg error">Failed to send. Please try again.</p>}
+                </form>
+             </div>
+             
+             <div className="contact-visual fade-in" ref={addToRefs}>
+                <div className="info-box">
+                    <i className="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h4>Location</h4>
+                        <p>Pune, Maharashtra, India</p>
+                    </div>
                 </div>
-                <div className="form-group full-width">
-                  <label>Subject</label>
-                  <input type="text" name="subject" placeholder="Opportunity for DevOps Engineer" required />
+                <div className="info-box">
+                    <i className="fas fa-envelope"></i>
+                    <div>
+                        <h4>Email</h4>
+                        <a href="mailto:jadhavganesh35768@gmail.com">jadhavganesh35768@gmail.com</a>
+                    </div>
                 </div>
-                <div className="form-group full-width">
-                  <label>Message</label>
-                  <textarea name="message" rows="5" placeholder="How can I help you?" required></textarea>
+                <div className="social-connect">
+                    <h4>Connect Socially</h4>
+                    <div className="social-icons">
+                        <a href="https://www.linkedin.com/in/ganesh-jadhav-887063256" target="_blank" rel="noopener noreferrer"><i className="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/GANESH560-w" target="_blank" rel="noopener noreferrer"><i className="fab fa-github"></i></a>
+                    </div>
                 </div>
-                <button type="submit" className="btn-submit" disabled={emailStatus === 'sending'}>
-                  <span>{emailStatus === 'sending' ? 'Sending...' : 'Send Message'}</span>
-                  <i className={`fas ${emailStatus === 'sending' ? 'fa-spinner fa-spin' : 'fa-paper-plane'}`}></i>
-                </button>
-                {emailStatus === 'success' && <p className="status-msg success"><i className="fas fa-check-circle"></i> Message sent successfully!</p>}
-                {emailStatus === 'error' && <p className="status-msg error"><i className="fas fa-exclamation-circle"></i> Failed to send message. Please try again.</p>}
-              </form>
-            </div>
+             </div>
           </div>
         </div>
       </section>
@@ -554,13 +629,6 @@ function App() {
       >
         <i className="fas fa-arrow-up"></i>
       </button>
-
-      {/* Project Modal */}
-      <ProjectModal 
-        isOpen={isModalOpen} 
-        project={selectedProject} 
-        onClose={closeProjectModal} 
-      />
     </div>
   );
 }
@@ -639,11 +707,11 @@ function TimelineItem({ date, title, company, desc, refCallback }) {
   );
 }
 
-function CertCard({ title, company, year, refCallback }) {
+function CertCard({ title, company, year, icon, refCallback }) {
   return (
     <div className="cert-card fade-in" ref={refCallback}>
       <div className="cert-icon">
-        <i className="fas fa-certificate"></i>
+        <i className={icon || 'fas fa-certificate'}></i>
       </div>
       <div className="cert-info">
         <h3>{title}</h3>
