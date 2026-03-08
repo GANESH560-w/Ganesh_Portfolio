@@ -502,42 +502,42 @@ function App() {
             <CertCard 
               title="Introduction to Cloud Security"
               company="Coursera"
-              year="2024"
+              year="2025"
               icon="fas fa-shield-alt"
               refCallback={addToRefs}
             />
             <CertCard 
               title="Introduction to Cloud Computing"
               company="Coursera"
-              year="2024"
+              year="2025"
               icon="fas fa-cloud"
               refCallback={addToRefs}
             />
             <CertCard 
               title="Job Simulation Solution Architecture"
               company="The Forage"
-              year="2024"
+              year="2025"
               icon="fas fa-project-diagram"
               refCallback={addToRefs}
             />
             <CertCard 
               title="Introduction to Docker & Microservices"
               company="Udemy"
-              year="2024"
+              year="2025"
               icon="fab fa-docker"
               refCallback={addToRefs}
             />
             <CertCard 
               title="Linux Bash Shell Scripting"
               company="Udemy"
-              year="2024"
+              year="2025"
               icon="fab fa-linux"
               refCallback={addToRefs}
             />
             <CertCard 
               title="Python Certification"
               company="HackerRank"
-              year="2024"
+              year="2025"
               icon="fab fa-python"
               refCallback={addToRefs}
             />
@@ -600,13 +600,13 @@ function App() {
                     <i className="fas fa-envelope"></i>
                     <div>
                         <h4>Email</h4>
-                        <a href="mailto:jadhavganesh35768@gmail.com">jadhavganesh35768@gmail.com</a>
+                        <a href="mailto:ganeshajadhav108@gmail.com">ganeshajadhav108@gmail.com</a>
                     </div>
                 </div>
                 <div className="social-connect">
                     <h4>Connect Socially</h4>
                     <div className="social-icons">
-                        <a href="https://www.linkedin.com/in/ganesh-jadhav-887063256" target="_blank" rel="noopener noreferrer"><i className="fab fa-linkedin"></i></a>
+                        <a href="https://www.linkedin.com/in/ganesh-jadhav-1616" target="_blank" rel="noopener noreferrer"><i className="fab fa-linkedin"></i></a>
                         <a href="https://github.com/GANESH560-w" target="_blank" rel="noopener noreferrer"><i className="fab fa-github"></i></a>
                     </div>
                 </div>
